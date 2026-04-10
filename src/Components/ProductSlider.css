@@ -1,0 +1,15 @@
+/* ProductSlider.css */
+.slider {
+  display: flex;
+  overflow-x: auto;
+  padding: 20px;
+}
+
+.slider::-webkit-scrollbar {
+  display: none;
+}
+.slider {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+}

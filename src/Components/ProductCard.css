@@ -1,0 +1,44 @@
+/* ProductCard.css */
+.card {
+  min-width: 180px;
+  height: 180px;
+  background: #f5f5f5;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 70%;
+  height: auto;
+}
+
+/* normal card */
+.card {
+  min-width: 180px;
+  height: 180px;
+  background: #f5f5f5;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+/* hover effect */
+.card:hover {
+  transform: translateY(-8px);   /* upar uth jayega */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2); /* shadow strong */
+  cursor: pointer;
+}
+
+.price {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #B12704; /* Amazon jaisa red */
+}
